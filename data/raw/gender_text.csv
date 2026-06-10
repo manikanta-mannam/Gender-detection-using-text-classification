@@ -1,0 +1,323 @@
+name,gender,text
+Alice,Female,loves travel and coffee
+John,Male,software engineer and gamer
+Maria,Female,fitness enthusiast and book reader
+Michael,Male,football fan and data science student
+Sophie,Female,artist and musician
+David,Male,developer who likes hiking
+Emma,Female,coder and digital marketer
+Alex,Male,basketball player and student
+Priya,Female,nurse who loves cooking and yoga
+Rahul,Male,cricket fan and mechanical engineer
+Lena,Female,photographer and nature lover
+Omar,Male,electrician who enjoys fishing
+Natalie,Female,teacher passionate about literature
+Chris,Male,financial analyst and chess enthusiast
+Isabella,Female,fashion blogger and interior designer
+Kevin,Male,gym addict and car enthusiast
+Zoe,Female,vegan chef and environmental activist
+Jason,Male,cybersecurity expert and podcast host
+Amelia,Female,speech therapist and avid reader
+Tyler,Male,construction worker and country music fan
+Hannah,Female,social worker and animal rescuer
+Ryan,Male,high school math teacher and runner
+Chloe,Female,UX designer and coffee connoisseur
+Nathan,Male,marine biologist and scuba diver
+Olivia,Female,pediatric nurse and crochet hobbyist
+Marcus,Male,architect and skateboarding enthusiast
+Grace,Female,elementary school teacher and gardener
+Aaron,Male,software developer and tabletop gamer
+Julia,Female,physical therapist and pilates instructor
+Brandon,Male,truck driver and hunting enthusiast
+Ella,Female,makeup artist and travel vlogger
+Patrick,Male,civil engineer and fly fishing hobbyist
+Abigail,Female,kindergarten teacher and baking enthusiast
+Derek,Male,IT support specialist and amateur photographer
+Mia,Female,lactation consultant and yoga instructor
+Trevor,Male,plumber and weekend golfer
+Brooke,Female,event planner and wine enthusiast
+Wesley,Male,security guard and karate practitioner
+Hazel,Female,museum curator and watercolor painter
+Xavier,Male,investment banker and polo player
+Nora,Female,librarian and mystery novel writer
+Caleb,Male,electrician and motorcycle rider
+Addison,Female,graphic designer and plant collector
+Owen,Male,firefighter and amateur chef
+Stella,Female,marketing specialist and aerial yoga fan
+Liam,Male,data analyst who loves board games
+Evelyn,Female,pharmacist and marathon runner
+Logan,Male,video game developer and speedrunner
+Violet,Female,nutritionist and home baker
+Cameron,Male,journalist and documentary filmmaker
+Sneha,Female,loves dance and classical music enthusiast
+Anjali,Female,yoga teacher and meditation guide
+Pooja,Female,software developer who loves painting
+Kavya,Female,designer and travel blogger
+Deepika,Female,actress and fitness enthusiast
+Ananya,Female,student who loves books and cooking
+Divya,Female,doctor and classical dance lover
+Nisha,Female,marketing professional and foodie
+Sunita,Female,homemaker who loves gardening
+Geeta,Female,teacher and knitting enthusiast
+Rekha,Female,accountant and music lover
+Meena,Female,nurse and community volunteer
+Lakshmi,Female,housewife and temple devotee
+Saranya,Female,engineer and wildlife photographer
+Lavanya,Female,graphic artist and nature lover
+Mythili,Female,classical musician and dancer
+Revathi,Female,doctor and yoga practitioner
+Sangeetha,Female,software engineer and singer
+Keerthi,Female,content creator and traveler
+Haritha,Female,environmental activist and teacher
+Amrit,Male,software developer and cricket fan
+Arjun,Male,entrepreneur and gym enthusiast
+Vikram,Male,engineer and motorcycle rider
+Sanjay,Male,manager and chess player
+Rajesh,Male,teacher and badminton player
+Suresh,Male,accountant and farmer
+Karan,Male,actor fan and social media user
+Amit,Male,data scientist and football fan
+Deepak,Male,software engineer and gamer
+Nikhil,Male,developer and music producer
+Rohit,Male,cricketer fan and sports analyst
+Aakash,Male,student and startup enthusiast
+Gautam,Male,researcher and book reader
+Vivek,Male,programmer and philosophy student
+Pranav,Male,musician and sound engineer
+Shivam,Male,fitness trainer and athlete
+Rishi,Male,doctor and meditation practitioner
+Kartik,Male,filmmaker and photographer
+Varun,Male,web developer and gaming enthusiast
+Aman,Male,architect and cycling advocate
+Ayesha,Female,fashion designer and makeup artist
+Fatima,Female,teacher and community leader
+Zara,Female,model and content creator
+Sara,Female,journalist and book lover
+Aisha,Female,doctor and philanthropist
+Nadia,Female,psychologist and wellness coach
+Layla,Female,artist and poet
+Yasmin,Female,researcher and cultural activist
+Hana,Female,nurse and volunteer worker
+Leila,Female,writer and social activist
+Ahmed,Male,engineer and entrepreneur
+Khalid,Male,doctor and community leader
+Omar,Male,lawyer and debate champion
+Hassan,Male,teacher and football coach
+Yousef,Male,developer and AI researcher
+Tariq,Male,businessman and golfer
+Bilal,Male,student and social media influencer
+Zaid,Male,scientist and robotics enthusiast
+Adam,Male,athlete and personal trainer
+Faisal,Male,financial analyst and investor
+Sofia,Female,architect and interior designer
+Elena,Female,biologist and environmental activist
+Anna,Female,nurse and knitting enthusiast
+Nina,Female,writer and language teacher
+Vera,Female,artist and museum guide
+Marta,Female,chef and food blogger
+Katya,Female,ballet dancer and music teacher
+Irina,Female,scientist and researcher
+Olga,Female,doctor and community health worker
+Natalya,Female,teacher and classical pianist
+Ivan,Male,programmer and chess master
+Sergei,Male,engineer and hockey fan
+Dmitri,Male,physicist and researcher
+Alexei,Male,developer and video game enthusiast
+Nikolai,Male,writer and history buff
+Pavel,Male,musician and composer
+Andrei,Male,athlete and football player
+Mikhail,Male,doctor and marathon runner
+Boris,Male,businessman and wine enthusiast
+Konstantin,Male,architect and mountain climber
+Yuki,Female,anime fan and graphic designer
+Sakura,Female,florist and tea ceremony practitioner
+Hana,Female,teacher and origami enthusiast
+Akemi,Female,researcher and calligraphy artist
+Mei,Female,fashion designer and blogger
+Lin,Female,software engineer and dance lover
+Xiao,Female,student and watercolor painter
+Ying,Female,professor and classical music fan
+Wei,Female,entrepreneur and yoga practitioner
+Fang,Female,chef and travel blogger
+Kenji,Male,engineer and anime creator
+Hiroshi,Male,programmer and manga artist
+Takeshi,Male,businessman and martial arts practitioner
+Ryu,Male,athlete and gamer
+Sato,Male,teacher and hiking enthusiast
+Yuto,Male,student and soccer player
+Haruto,Male,developer and robot builder
+Ren,Male,musician and photographer
+Sota,Male,scientist and astronomy fan
+Jin,Male,actor and K-pop enthusiast
+Sun,Female,researcher and nature photographer
+Jia,Female,teacher and calligraphy practitioner
+Mei Ling,Female,designer and travel enthusiast
+Rania,Female,journalist and human rights activist
+Maryam,Female,doctor and community volunteer
+Rima,Female,teacher and storyteller
+Fatou,Female,entrepreneur and fashion designer
+Amara,Female,nurse and community health worker
+Sade,Female,artist and musician
+Adaeze,Female,lawyer and social activist
+Chioma,Female,teacher and children's book author
+Ngozi,Female,businesswoman and philanthropist
+Emeka,Male,engineer and football player
+Chukwu,Male,developer and tech entrepreneur
+Obinna,Male,lawyer and debate coach
+Tunde,Male,teacher and community leader
+Segun,Male,musician and sound producer
+Adebayo,Male,businessman and investor
+Babatunde,Male,doctor and medical researcher
+Olumide,Male,architect and urban planner
+Femi,Male,journalist and documentary maker
+Dele,Male,athlete and sports coach
+Amelia,Female,physiotherapist and yoga teacher
+Lucy,Female,graphic designer and illustrator
+Charlotte,Female,pediatrician and children's author
+Emily,Female,writer and nature lover
+Poppy,Female,florist and event stylist
+Isla,Female,marine biologist and conservationist
+Jessica,Female,marketing manager and fitness fan
+Lauren,Female,interior designer and DIY enthusiast
+Katie,Female,social worker and animal rights advocate
+Molly,Female,baker and food photographer
+George,Male,software developer and hiking fan
+James,Male,accountant and cricket enthusiast
+William,Male,teacher and history buff
+Harry,Male,athlete and football coach
+Charlie,Male,musician and podcast host
+Oliver,Male,researcher and chess player
+Jack,Male,firefighter and amateur chef
+Thomas,Male,engineer and cycling advocate
+Ben,Male,journalist and nature photographer
+Max,Male,startup founder and product manager
+Valentina,Female,fashion designer and blogger
+Camila,Female,nurse and salsa dancer
+Isabella,Female,teacher and book club organizer
+Lucia,Female,chef and food blogger
+Mariana,Female,artist and muralist
+Fernanda,Female,psychologist and wellness writer
+Gabriela,Female,entrepreneur and fitness coach
+Adriana,Female,architect and urban explorer
+Catalina,Female,researcher and environmental activist
+Jimena,Female,journalist and human rights defender
+Santiago,Male,engineer and football fan
+Mateo,Male,developer and music producer
+Sebastián,Male,doctor and marathon runner
+Alejandro,Male,businessman and salsa dancer
+Diego,Male,filmmaker and photographer
+Nicolás,Male,teacher and mountain climber
+Andrés,Male,lawyer and debate enthusiast
+Felipe,Male,musician and music teacher
+Julián,Male,chef and food entrepreneur
+Ricardo,Male,researcher and science communicator
+Amara,Female,student and community volunteer
+Kofi,Male,engineer and football analyst
+Abena,Female,teacher and storyteller
+Kwame,Male,developer and chess player
+Ama,Female,nurse and health activist
+Yaw,Male,businessman and investor
+Akosua,Female,designer and fashion blogger
+Esi,Female,doctor and community health volunteer
+Kweku,Male,journalist and documentary filmmaker
+Nana,Female,researcher and environmentalist
+Preethi,Female,software engineer and bharatanatyam dancer
+Shreya,Female,content writer and book reviewer
+Swathi,Female,teacher and classical singer
+Meghana,Female,graphic designer and travel blogger
+Bhavana,Female,doctor and wellness coach
+Harini,Female,researcher and music composer
+Vaishnavi,Female,developer and robotics enthusiast
+Nithya,Female,nurse and volunteer social worker
+Ramya,Female,entrepreneur and fitness trainer
+Pavithra,Female,artist and cultural activist
+Suraj,Male,software developer and gamer
+Karthik,Male,engineer and cricket enthusiast
+Naveen,Male,teacher and photographer
+Siddharth,Male,businessman and startup founder
+Aditya,Male,researcher and astronomy fan
+Akshay,Male,actor fan and sports enthusiast
+Manish,Male,developer and chess master
+Ajay,Male,doctor and marathon runner
+Rajan,Male,accountant and badminton player
+Venkat,Male,manager and music lover
+Aarav,Male,student and coding enthusiast
+Ishaan,Male,filmmaker and content creator
+Dhruv,Male,physicist and science communicator
+Kabir,Male,musician and poet
+Aryan,Male,athlete and fitness coach
+Reyansh,Male,developer and AI researcher
+Vihaan,Male,entrepreneur and social media influencer
+Advait,Male,researcher and debater
+Tejas,Male,architect and urban planner
+Neel,Male,data analyst and cricket statistician
+Aditi,Female,yoga instructor and nutritionist
+Ritika,Female,fashion blogger and makeup enthusiast
+Simran,Female,teacher and Bollywood dance fan
+Tanvi,Female,researcher and travel blogger
+Riya,Female,student and classical musician
+Anika,Female,developer and digital artist
+Nidhi,Female,journalist and social activist
+Kriti,Female,chef and food blogger
+Sonia,Female,doctor and community health worker
+Isha,Female,entrepreneur and motivational speaker
+Gabriel,Male,engineer and football enthusiast
+Lucas,Male,developer and gaming streamer
+Rafael,Male,teacher and mountain biker
+Rodrigo,Male,musician and producer
+Gustavo,Male,architect and urban designer
+Leonardo,Male,researcher and science writer
+Eduardo,Male,businessman and investor
+Thiago,Male,athlete and fitness coach
+Renato,Male,chef and culinary blogger
+Caio,Male,journalist and documentary filmmaker
+Isabela,Female,designer and blogger
+Beatriz,Female,nurse and wellness advocate
+Larissa,Female,teacher and book club host
+Leticia,Female,psychologist and mindfulness coach
+Bruna,Female,artist and muralist
+Rafaela,Female,entrepreneur and startup founder
+Giovanna,Female,researcher and science communicator
+Natalia,Female,social worker and community activist
+Rebeca,Female,chef and food photographer
+Bianca,Female,doctor and public health advocate
+Marco,Male,software engineer and rock climber
+Luca,Male,designer and photographer
+Matteo,Male,scientist and amateur astronomer
+Antonio,Male,chef and food entrepreneur
+Francesco,Male,journalist and travel writer
+Davide,Male,developer and open-source contributor
+Simone,Male,teacher and philosophy enthusiast
+Roberto,Male,businessman and wine collector
+Stefano,Male,architect and urban planner
+Gianluca,Male,musician and record producer
+Chiara,Female,fashion designer and stylist
+Francesca,Female,teacher and language lover
+Federica,Female,doctor and medical researcher
+Valentina,Female,researcher and environmental activist
+Alessia,Female,entrepreneur and lifestyle blogger
+Giulia,Female,nurse and community health worker
+Martina,Female,artist and illustrator
+Serena,Female,chef and food blogger
+Elisa,Female,psychologist and wellness coach
+Silvia,Female,journalist and human rights advocate
+Mehmet,Male,engineer and soccer fan
+Ahmet,Male,developer and tech entrepreneur
+Mustafa,Male,teacher and community leader
+Ali,Male,businessman and chess enthusiast
+Can,Male,researcher and science writer
+Burak,Male,musician and producer
+Emre,Male,doctor and marathon runner
+Serkan,Male,architect and urban explorer
+Ozan,Male,filmmaker and photographer
+Mert,Male,journalist and documentary maker
+Zeynep,Female,designer and fashion blogger
+Ayse,Female,teacher and book lover
+Elif,Female,researcher and social activist
+Selin,Female,nurse and wellness advocate
+Merve,Female,entrepreneur and startup founder
+Büşra,Female,psychologist and mindfulness coach
+Esra,Female,doctor and community health worker
+Pinar,Female,artist and photographer
+Gülsüm,Female,chef and food blogger
+Yasemin,Female,journalist and human rights defender
